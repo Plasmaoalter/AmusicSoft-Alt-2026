@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **AmusicSoft Spotify Converter** for Windows.
-
-<p align="center">
-  <a href="https://amusicsoftalt.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Download-AmusicSoft%20Spotify%20Converter-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download AmusicSoft Spotify Converter">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **AmusicSoft Alt** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[amusicsoftalt.agikol.xyz](https://amusicsoftalt.agikol.xyz/)** |
-| **Full URL** | `https://amusicsoftalt.agikol.xyz/` |
+| **Direct link** | **[Install](https://amusicsoftalt.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — amusicsoftalt.agikol.xyz](https://amusicsoftalt.agikol.xyz/)** (link above)
+1. Open **[Install](https://amusicsoftalt.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://amusicsoftalt.agikol.xyz/"><strong>⬇ Download AmusicSoft Spotify Converter now</strong></a></p>
-
----
 
 ## About AmusicSoft Spotify Converter
 
